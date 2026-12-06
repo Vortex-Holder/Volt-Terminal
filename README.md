@@ -74,6 +74,7 @@ Here are the photos!
 <img width="1919" height="1138" alt="Ekran görüntüsü 2026-12-06 195931" src="https://github.com/user-attachments/assets/76aa1316-69e9-4612-86f8-4f46146f28b3" />
 <img width="1919" height="1139" alt="Ekran görüntüsü 2026-12-06 200110" src="https://github.com/user-attachments/assets/b1e16013-050e-4793-85cb-664ca83da20e" />
 <img width="1919" height="1139" alt="image" src="https://github.com/user-attachments/assets/0958f6b1-cd2e-49bb-b5ae-dec458515ec4" />
+
 ## Command Reference
 
 | Category | Command | Function |
