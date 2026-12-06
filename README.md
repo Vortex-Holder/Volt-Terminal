@@ -1,4 +1,3 @@
-<img width="1919" height="1140" alt="Ekran görüntüsü 2026-12-06 195750" src="https://github.com/user-attachments/assets/7cc0a7c0-9cf0-411b-909a-fe2cccbe064b" />
 # Volt Terminal
 
 **Volt Terminal** is a lightweight, standalone console utility developed by **AltsStudio** that brings system management, network and security diagnostics, IP-based messaging, math tools, and built-in AI chat together inside a dedicated **mintty** terminal environment.
