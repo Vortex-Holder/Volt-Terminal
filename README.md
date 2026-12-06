@@ -67,6 +67,7 @@ Everyday Windows administration and file navigation tasks can be handled directl
 
 
 ### 8. Photos
+Here are the photos!
 <img width="1919" height="1139" alt="Ekran görüntüsü 2026-12-06 182035" src="https://github.com/user-attachments/assets/5f59cb19-a108-45fc-920b-ac631d9fc270" />
 
 ## Command Reference
