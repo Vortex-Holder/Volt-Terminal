@@ -68,6 +68,7 @@ Everyday Windows administration and file navigation tasks can be handled directl
 
 ### 8. Photos
 Here are the photos!
+
 <img width="1919" height="1140" alt="Ekran görüntüsü 2026-12-06 195750" src="https://github.com/user-attachments/assets/8c9e360a-a56e-435e-a621-3aba7decdad4" />
 <img width="1919" height="1139" alt="Ekran görüntüsü 2026-12-06 182035" src="https://github.com/user-attachments/assets/5f59cb19-a108-45fc-920b-ac631d9fc270" />
 <img width="1919" height="1138" alt="Ekran görüntüsü 2026-12-06 195931" src="https://github.com/user-attachments/assets/76aa1316-69e9-4612-86f8-4f46146f28b3" />
